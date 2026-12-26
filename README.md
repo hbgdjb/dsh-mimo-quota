@@ -68,4 +68,4 @@ npm pack --pack-destination dist
 
 ## License
 
-MIT
+MITNC-1.1 (MIT + No Capture License) — see [LICENSE](LICENSE).
